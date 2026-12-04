@@ -83,3 +83,21 @@ footer { text-align: center; color: #6b7c90; padding: 16px 0; }
 .courses-cta p { color: #52657a; }
 @media (max-width: 800px) { .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .course-grid { grid-template-columns: 1fr; } .course-card { padding: 19px; } .courses-intro { padding-top: 24px; } }
+
+
+.course-button { display: flex; justify-content: center; align-items: center; gap: 9px; width: 100%; margin-top: 18px; text-align: center; font-weight: 700; }
+.course-button:hover { transform: translateY(-1px); }
+.detail-page { max-width: 820px; margin: 0 auto; }
+.back-link { display: inline-block; color: #1769aa; text-decoration: none; font-weight: 700; margin: 18px 0 8px; }
+.back-link:hover { text-decoration: underline; }
+.detail-hero { background: linear-gradient(135deg, #174a7e, #2676ad); color: white; border-radius: 18px; padding: 34px; margin: 10px 0 20px; }
+.detail-hero .eyebrow { color: #d5eaff; }
+.detail-hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 12px 0; }
+.detail-lead { font-size: 1.12rem; color: #eef7ff; }
+.detail-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.detail-meta span { background: rgba(255,255,255,.16); padding: 7px 12px; border-radius: 20px; font-size: .9rem; }
+.detail-card { padding: 28px; }
+.detail-card h2 { margin-top: 12px; }
+.detail-card li { margin: 8px 0; color: #52657a; }
+.secondary-button { display: inline-block; margin: 12px 0 0 8px; padding: 9px 16px; border: 1px solid #1769aa; border-radius: 7px; color: #1769aa; text-decoration: none; font-weight: 700; }
+@media (max-width: 560px) { .detail-hero { padding: 23px; } .detail-card { padding: 20px; } .secondary-button { margin-left: 0; } }
