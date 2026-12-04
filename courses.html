@@ -3,36 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IT-центр — Курсы</title>
+  <meta name="description" content="Курсы IT-центра: HTML и CSS, Python, компьютерная грамотность.">
+  <title>Курсы — IT-центр</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <img src="images/logo.png" alt="Логотип IT-центра" class="logo">
-    <div><h1>Наши курсы</h1><p>Выберите направление для обучения</p></div>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Логотип IT-центра" class="logo">
+      <span><strong>IT-центр</strong><small>Учебный центр цифровых технологий</small></span>
+    </a>
   </header>
-  <nav>
+
+  <nav aria-label="Главное меню">
     <a href="index.html">Главная</a>
     <a href="courses.html" aria-current="page">Курсы</a>
     <a href="contacts.html">Контакты</a>
   </nav>
-  <main>
-    <section class="card">
-      <h2>1. Основы HTML и CSS</h2>
-      <p>Научитесь создавать структуру веб-страниц и оформлять их с помощью CSS.</p>
-      <p class="meta">Продолжительность: 4 недели · Уровень: начинающий</p>
+
+  <main class="courses-page">
+    <section class="courses-intro">
+      <span class="eyebrow">ОБУЧЕНИЕ • ПРАКТИКА • РЕЗУЛЬТАТ</span>
+      <h1>Наши курсы</h1>
+      <p>Выберите направление, чтобы сделать первый шаг в мире информационных технологий. Объясняем простым языком, закрепляем знания практикой и помогаем создать собственные проекты.</p>
     </section>
-    <section class="card">
-      <h2>2. Программирование на Python</h2>
-      <p>Изучите переменные, условия, циклы, функции и основы написания программ.</p>
-      <p class="meta">Продолжительность: 6 недель · Уровень: начинающий</p>
+
+    <section class="course-grid" aria-label="Список курсов">
+      <article class="course-card">
+        <div class="course-icon html-icon" aria-hidden="true">&lt;/&gt;</div>
+        <span class="course-tag">ВЕБ-РАЗРАБОТКА</span>
+        <h2>Основы HTML и CSS</h2>
+        <p class="course-lead">Создайте свой первый красивый сайт с нуля.</p>
+        <p>Вы познакомитесь с языком HTML, научитесь размещать на странице текст, изображения, ссылки и формы. Затем освоите CSS: цвета, шрифты, отступы, карточки и адаптивную верстку для телефонов и компьютеров.</p>
+        <h3>Чему вы научитесь</h3>
+        <ul>
+          <li>Создавать структуру веб-страниц</li>
+          <li>Оформлять сайт с помощью CSS</li>
+          <li>Добавлять изображения и навигацию</li>
+          <li>Публиковать готовый сайт в интернете</li>
+        </ul>
+        <div class="course-footer"><span>◷ 4 недели</span><span>Начинающий</span></div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-icon python-icon" aria-hidden="true">Py</div>
+        <span class="course-tag">ПРОГРАММИРОВАНИЕ</span>
+        <h2>Программирование на Python</h2>
+        <p class="course-lead">Научитесь мыслить как программист и писать код.</p>
+        <p>Начните с основ одного из самых популярных языков программирования. На практических примерах разберёте, как хранить данные, принимать решения в программе, повторять действия и создавать небольшие полезные приложения.</p>
+        <h3>Чему вы научитесь</h3>
+        <ul>
+          <li>Работать с переменными и типами данных</li>
+          <li>Использовать условия и циклы</li>
+          <li>Создавать функции</li>
+          <li>Писать простые программы самостоятельно</li>
+        </ul>
+        <div class="course-footer"><span>◷ 6 недель</span><span>Начинающий</span></div>
+      </article>
+
+      <article class="course-card">
+        <div class="course-icon computer-icon" aria-hidden="true">⌘</div>
+        <span class="course-tag">ЦИФРОВЫЕ НАВЫКИ</span>
+        <h2>Основы компьютерной грамотности</h2>
+        <p class="course-lead">Уверенно пользуйтесь компьютером каждый день.</p>
+        <p>Освойте основные навыки работы за компьютером. Вы научитесь организовывать файлы и папки, пользоваться браузером, безопасно искать информацию в интернете и создавать документы и презентации.</p>
+        <h3>Чему вы научитесь</h3>
+        <ul>
+          <li>Работать с файлами и папками</li>
+          <li>Пользоваться браузером и электронной почтой</li>
+          <li>Создавать документы и презентации</li>
+          <li>Соблюдать правила цифровой безопасности</li>
+        </ul>
+        <div class="course-footer"><span>◷ 3 недели</span><span>Начинающий</span></div>
+      </article>
     </section>
-    <section class="card">
-      <h2>3. Основы компьютерной грамотности</h2>
-      <p>Освойте работу с файлами, папками, интернетом и основными офисными программами.</p>
-      <p class="meta">Продолжительность: 3 недели · Уровень: начинающий</p>
+
+    <section class="courses-cta">
+      <h2>Готовы начать обучение?</h2>
+      <p>Выберите подходящий курс и свяжитесь с нами — мы ответим на ваши вопросы.</p>
+      <a class="button" href="contacts.html">Связаться с нами</a>
     </section>
   </main>
+
   <footer>© 2026 IT-центр. Учебный проект.</footer>
 </body>
 </html>
